@@ -1,0 +1,47 @@
+body{
+    color: black;
+  font-family: "Sevillana", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+    
+
+.image{
+    width: 20px;
+}
+.main{
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    background-color: burlywood;
+    background: linear-gradient(to right, #fbbf24, #f59e0b);
+    display: flex;
+    flex-direction: column;
+}
+
+.one{
+    height: 100vh;
+    background-color: transparent;
+    width: 100%;
+}
+.two{
+    height: auto;
+    background-color: transparent;
+    width: 100%;
+}
+.three{
+    height: 100vh;
+    background-color: transparent;
+    width: 100%;
+}
+.mt-sm{
+    margin-top: 150px;
+}
+.web{
+       border-bottom: 15px solid gray;
+    border-right: 15px solid gray;
+    margin-top: 100px;
+    height: 300px;
+}
